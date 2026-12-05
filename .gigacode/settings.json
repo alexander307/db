@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which *)",
+      "Bash(npm *)",
+      "Bash(pip show *)",
+      "Bash(brew *)",
+      "Bash(openspec *)",
+      "Bash(find *)",
+      "Skill(extension-creator)"
+    ]
+  },
+  "$version": 4
+}

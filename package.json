@@ -1,0 +1,11 @@
+{
+  "name": "user-db-api",
+  "version": "1.0.0",
+  "description": "TypeScript types for the User Database API",
+  "scripts": {
+    "generate-types": "openapi-typescript openapi.json -o app/types/api-types.d.ts"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.0.0"
+  }
+}
